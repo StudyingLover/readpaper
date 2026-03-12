@@ -1,0 +1,8 @@
+.venv
+storage
+flagged
+.env
+__pycache__
+temp/
+*.backend
+*.db
